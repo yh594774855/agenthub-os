@@ -1,0 +1,42 @@
+{
+  "decisions": [
+    {
+      "name": "Archil Holiday Hackathon",
+      "source": "https://archil.com/holiday-hackathon",
+      "deadline": "2026-12-15T15:59:00+08:00",
+      "flags": [],
+      "next_action": "Verify official source and eligibility before acting"
+    },
+    {
+      "name": "Example expired offer (fictional)",
+      "source": "unknown",
+      "deadline": "2026-12-01T00:00:00+00:00",
+      "flags": [
+        "Paid/card/identity requirement: skip or verify",
+        "Missing HTTPS source",
+        "Expired"
+      ],
+      "next_action": "Review constraints before acting"
+    },
+    {
+      "name": "Example unverified offer (fictional)",
+      "source": "unknown",
+      "deadline": "unknown",
+      "flags": [
+        "Missing HTTPS source",
+        "Deadline unknown"
+      ],
+      "next_action": "Review constraints before acting"
+    }
+  ],
+  "advice": null,
+  "handoff_sha256": "23f83bc13b8e88290ca7630890d23e1319d5ecf46593b839163541b6b54ef0f3",
+  "model_usage": null,
+  "stage": "review",
+  "backend": "archil",
+  "mode": "rules",
+  "worker": "192.168.249.2",
+  "pid": 675,
+  "seconds": 0.0031,
+  "checked_at": "2026-12-12T16:25:59.547967+00:00"
+}

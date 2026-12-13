@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Archil Holiday Hackathon",
+      "reward": "Hardware and credits",
+      "deadline": "2026-12-15T15:59:00+08:00",
+      "conditions": "Free entry; verify actual use and public submission",
+      "source": "https://archil.com/holiday-hackathon"
+    },
+    {
+      "name": "Example expired offer (fictional)",
+      "reward": "Trial",
+      "deadline": "2026-12-01T00:00:00+00:00",
+      "conditions": "Card required",
+      "source": "unknown"
+    },
+    {
+      "name": "Example unverified offer (fictional)",
+      "reward": "Unknown",
+      "deadline": "unknown",
+      "conditions": "Unknown eligibility",
+      "source": "unknown"
+    }
+  ],
+  "source_sha256": "1a959cc2c92d7995418bbf454a23dd8146939b5d794e9bea797051d80003f640",
+  "model_usage": null,
+  "stage": "extract",
+  "backend": "archil",
+  "mode": "rules",
+  "worker": "192.168.249.2",
+  "pid": 673,
+  "seconds": 0.0034,
+  "checked_at": "2026-12-12T16:25:55.196360+00:00"
+}

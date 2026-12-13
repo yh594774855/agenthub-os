@@ -1,0 +1,94 @@
+{
+  "task_id": "70dbe8b3387fcd5fcf387bca0c0dc95403f9a247640603e9d34fb6125bbf8db6",
+  "backend": "archil",
+  "mode": "rules",
+  "as_of": "2026-12-13T00:25:00+08:00",
+  "events": [
+    {
+      "stage": "extract",
+      "status": "cache hit",
+      "seconds": 0.185
+    },
+    {
+      "stage": "review",
+      "status": "cache hit",
+      "seconds": 0.203
+    }
+  ],
+  "extract": {
+    "items": [
+      {
+        "name": "Archil Holiday Hackathon",
+        "reward": "Hardware and credits",
+        "deadline": "2026-12-15T15:59:00+08:00",
+        "conditions": "Free entry; verify actual use and public submission",
+        "source": "https://archil.com/holiday-hackathon"
+      },
+      {
+        "name": "Example expired offer (fictional)",
+        "reward": "Trial",
+        "deadline": "2026-12-01T00:00:00+00:00",
+        "conditions": "Card required",
+        "source": "unknown"
+      },
+      {
+        "name": "Example unverified offer (fictional)",
+        "reward": "Unknown",
+        "deadline": "unknown",
+        "conditions": "Unknown eligibility",
+        "source": "unknown"
+      }
+    ],
+    "source_sha256": "1a959cc2c92d7995418bbf454a23dd8146939b5d794e9bea797051d80003f640",
+    "model_usage": null,
+    "stage": "extract",
+    "backend": "archil",
+    "mode": "rules",
+    "worker": "192.168.249.2",
+    "pid": 673,
+    "seconds": 0.0034,
+    "checked_at": "2026-12-12T16:25:55.196360+00:00"
+  },
+  "review": {
+    "decisions": [
+      {
+        "name": "Archil Holiday Hackathon",
+        "source": "https://archil.com/holiday-hackathon",
+        "deadline": "2026-12-15T15:59:00+08:00",
+        "flags": [],
+        "next_action": "Verify official source and eligibility before acting"
+      },
+      {
+        "name": "Example expired offer (fictional)",
+        "source": "unknown",
+        "deadline": "2026-12-01T00:00:00+00:00",
+        "flags": [
+          "Paid/card/identity requirement: skip or verify",
+          "Missing HTTPS source",
+          "Expired"
+        ],
+        "next_action": "Review constraints before acting"
+      },
+      {
+        "name": "Example unverified offer (fictional)",
+        "source": "unknown",
+        "deadline": "unknown",
+        "flags": [
+          "Missing HTTPS source",
+          "Deadline unknown"
+        ],
+        "next_action": "Review constraints before acting"
+      }
+    ],
+    "advice": null,
+    "handoff_sha256": "23f83bc13b8e88290ca7630890d23e1319d5ecf46593b839163541b6b54ef0f3",
+    "model_usage": null,
+    "stage": "review",
+    "backend": "archil",
+    "mode": "rules",
+    "worker": "192.168.249.2",
+    "pid": 675,
+    "seconds": 0.0031,
+    "checked_at": "2026-12-12T16:25:59.547967+00:00"
+  }
+}
