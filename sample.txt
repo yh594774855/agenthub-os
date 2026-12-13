@@ -1,0 +1,5 @@
+name | reward | deadline | conditions | source
+Archil Holiday Hackathon | Hardware and credits | 2026-12-15T15:59:00+08:00 | Free entry; verify actual use and public submission | https://archil.com/holiday-hackathon
+Archil Holiday Hackathon | Hardware and credits | 2026-12-15T15:59:00+08:00 | Free entry; verify actual use and public submission | https://archil.com/holiday-hackathon
+Example expired offer (fictional) | Trial | 2026-12-01T00:00:00+00:00 | Card required | unknown
+Example unverified offer (fictional) | Unknown | unknown | Unknown eligibility | unknown
