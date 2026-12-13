@@ -1,0 +1,53 @@
+{
+  "decisions": [
+    {
+      "name": "Archil Holiday Hackathon",
+      "source": "https://archil.com/holiday-hackathon",
+      "deadline": "2026-12-15T15:59:00+08:00",
+      "flags": [],
+      "next_action": "Verify official source and eligibility before acting"
+    },
+    {
+      "name": "Example expired offer (fictional)",
+      "source": "unknown",
+      "deadline": "2026-12-01T00:00:00+00:00",
+      "flags": [
+        "Paid/card/identity requirement: skip or verify",
+        "Missing HTTPS source",
+        "Expired"
+      ],
+      "next_action": "Review constraints before acting"
+    },
+    {
+      "name": "Example unverified offer (fictional)",
+      "source": "unknown",
+      "deadline": "unknown",
+      "flags": [
+        "Missing HTTPS source",
+        "Deadline unknown"
+      ],
+      "next_action": "Review constraints before acting"
+    }
+  ],
+  "advice": "**Prioritized Action List**\n\n1. **Archil Holiday Hackathon**  \n   - **Action:** Confirm the official entry requirements and eligibility criteria (e.g., “free entry”, required public submission, and any usage verification) before deciding to participate.  \n   - **Rationale:** No flags were raised; the deadline is upcoming, so verification of the conditions is the highest‑priority step.\n\n2. **Example expired offer (fictional)**  \n   - **Action:** Flag this offer as **inactive/expired** and exclude it from any further consideration or follow‑up.  \n   - **Rationale:** The deadline has already passed and the source is unknown, making the offer non‑actionable.\n\n3. **Example unverified offer (fictional)**  \n   - **Action:** Perform a preliminary source check (e.g., look for a secure HTTPS URL) and attempt to obtain a clear deadline and eligibility details before any further handling. If such information cannot be found, archive or discard the entry.  \n   - **Rationale:** Both the source and deadline are missing, and the lack of HTTPS raises trust concerns; additional verification is needed before any action.",
+  "handoff_sha256": "37f56ff9cb4fb6b98f174be2cb92b6668afb9f8258b409b899235d9b8a59bc2c",
+  "model_usage": {
+    "queue_time": 0.096548412,
+    "prompt_tokens": 463,
+    "prompt_time": 0.156499821,
+    "completion_tokens": 392,
+    "completion_time": 0.819245683,
+    "total_tokens": 855,
+    "total_time": 0.975745504,
+    "completion_tokens_details": {
+      "reasoning_tokens": 147
+    }
+  },
+  "stage": "review",
+  "backend": "archil",
+  "mode": "llm",
+  "worker": "192.168.249.2",
+  "pid": 674,
+  "seconds": 1.1867,
+  "checked_at": "2026-12-13T15:08:29.426005+00:00"
+}

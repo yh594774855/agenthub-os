@@ -1,0 +1,12 @@
+$ ./run_demo.sh --archil --llm --as-of 2026-12-13T23:10:00+08:00
+Run 5baa55f04817 | archil | llm
+Developer plan allowed by owner opt-in (prepaid promo credit); no open invoice
+Archil disk ID: dsk-REDACTED
+{'stage': 'extract', 'status': 'committed', 'seconds': 4.148}
+{'stage': 'review', 'status': 'committed', 'seconds': 4.967}
+Finished in 10.855s.
+
+$ ./run_demo.sh --archil --llm --as-of 2026-12-13T23:10:00+08:00   # identical rerun
+{'stage': 'extract', 'status': 'cache hit', 'seconds': 0.181}
+{'stage': 'review', 'status': 'cache hit', 'seconds': 0.278}
+Finished in 2.047s.
